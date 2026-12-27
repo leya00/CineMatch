@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated experiment runs
+reports/runs/
+
+# Large or temporary data
+*.jsonl
+
+# Local caches
+.cache/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/

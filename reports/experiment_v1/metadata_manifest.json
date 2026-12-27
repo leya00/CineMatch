@@ -1,0 +1,11 @@
+{
+  "mapping_sha256": "62bf7b9d9d643c3a70a6ca6a272c07c99cf1cdeb557e33f7334a44a31a0ca55e",
+  "metadata_sha256": "7886910dd1c4430ab6fef298bdeb933504e571e62b81f46dd08a4fff8f583dca",
+  "metadata_source": "Wikidata P136 (genre); retrieved via SPARQL; snapshot saved as movie_metadata.csv",
+  "catalogue_movies": 394,
+  "movies_with_genres": 393,
+  "content_weight": 0.25,
+  "rrf_k": 60,
+  "model_selection_split": "validation",
+  "official_test_used": false
+}
